@@ -1,0 +1,33 @@
+.final-editor { grid-template-columns: minmax(0, 1fr); }
+.service-detail-gallery { display: grid; gap: 8px; min-width: 0; font-size: 14px; }
+.service-detail-gallery small { color: var(--muted); line-height: 1.5; font-size: 12px; }
+.final-editor > * { min-width: 0; }
+.final-editor summary, .service-legacy-cover summary { font-size: 13px; color: var(--muted); cursor: pointer; margin-bottom: 12px; }
+.final-tabs { display: flex; padding: 4px; background: #f1f5fb; border-radius: 12px; gap: 2px; flex-wrap: wrap; }
+.final-tabs button { flex: 1 0 auto; padding: 9px 6px; border: none; border-radius: 9px; font-size: 12px; font-weight: 650; color: #526078; background: none; cursor: pointer; }
+.final-tabs button[aria-pressed=true] { background: white; color: #154ed1; box-shadow: 0 2px 8px #19305612; }
+.final-editor .content-structure { padding: 0; border: 0; }
+.final-editor .content-block-row { padding-inline: 6px; gap: 5px; }
+.final-editor input[aria-invalid=true] { border-color: #cb3535; }
+.final-price { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 16px; }
+.final-price s { font-size: 13px; color: var(--muted); }
+.final-price b, .final-preview small { font-size: 11px; color: #067657; background: #e8f9f2; padding: 4px 7px; border-radius: 7px; }
+.final-preview { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; overflow-wrap: anywhere; max-width: 410px; margin: auto; }
+.final-preview p { white-space: pre-line; color: var(--muted); line-height: 1.55; font-size: 14px; }
+.final-preview h3, .final-preview p { margin: 6px 0; }
+.final-preview img, .final-preview video { max-width: 100%; }
+.final-square { display: flex; gap: 14px; align-items: flex-start; }
+.final-badge-fields { display: grid; grid-template-columns: minmax(0, 1fr) 58px; gap: 10px; }
+.final-badge-fields .field { min-width: 0; }
+.final-badge-fields input[type="color"] { width: 100%; padding: 5px; cursor: pointer; }
+.final-ribbon {
+  display: inline-block; justify-self: start; max-width: 100%; overflow-wrap: anywhere;
+  font-size: 13px; font-weight: 800; line-height: 1.24; letter-spacing: .15px;
+  box-sizing: border-box; padding: 6px 22px 6px 12px;
+  clip-path: polygon(0 0,100% 0,calc(100% - 9px) 50%,100% 100%,0 100%);
+}
+.final-photo { position: relative; overflow: hidden; border-radius: 14px; background: #f6f8fb; }
+.final-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.final-photo .final-ribbon { position: absolute; left: 0; top: 15px; max-width: calc(100% - 8px); }
+.final-square > .final-photo { flex: 0 0 44%; aspect-ratio: 1; }
+.final-wide > .final-photo { width: 100%; aspect-ratio: 4/3; }

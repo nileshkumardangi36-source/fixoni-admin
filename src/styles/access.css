@@ -1,0 +1,99 @@
+[hidden] { display: none !important; }
+.sidebar-signout {
+  display: flex; align-items: center; gap: 12px; padding: 8px 13px;
+  background: transparent; border: 0; border-radius: 9px; cursor: pointer;
+  color: #c0cee4; font: inherit; font-size: .88rem;
+}
+.sidebar-signout:hover { color: white; background: #ffffff12; }
+.sidebar-signout svg { flex-shrink: 0; }
+.sidebar-status-dot:not([data-state="online"]) { border: 0; box-shadow: none; background: #9bacca; }
+.sidebar-status-dot[data-state="offline"] { background: #ff8585; }
+.sidebar-status-dot[data-state="partial"] { background: #ffca65; }
+.sidebar-footer-copy strong { font-size: .82rem; }
+.sidebar-footer-copy > span { font-size: .74rem; color: #b4c5dc; }
+@media (min-width: 1101px) {
+  .sidebar-collapsed .sidebar-signout { gap: 0; justify-content: center; }
+}
+
+/* Chromium ignores scrollbar pseudo-elements when the standard width is thin. */
+@supports selector(::-webkit-scrollbar) {
+  #admin-sidebar .sidebar-navigation-scroll, .order-details .drawer-body, .admin-editor .drawer-body {
+    scrollbar-width: auto; scrollbar-color: auto;
+  }
+  #admin-sidebar .sidebar-navigation-scroll::-webkit-scrollbar { width: 3px; }
+  .order-details .drawer-body::-webkit-scrollbar, .admin-editor .drawer-body::-webkit-scrollbar { width: 5px; }
+  :is(.order-details,.admin-editor) .drawer-body::-webkit-scrollbar-track { background: transparent; }
+  :is(.order-details,.admin-editor) .drawer-body::-webkit-scrollbar-thumb { background: #b5c5dc; border: 0; }
+  .sidebar-navigation-scroll::-webkit-scrollbar-button, :is(.order-details,.admin-editor) .drawer-body::-webkit-scrollbar-button {
+    display: none; height: 0; width: 0;
+  }
+}
+
+.order-details, .admin-editor { height: 100dvh; }
+.order-details .drawer-header { align-items: center; padding-block: 16px; }
+.order-details .drawer-header > div { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; overflow-wrap: anywhere; }
+.order-details .drawer-subtitle {
+  color: var(--brand-strong); background: var(--brand-soft); border-radius: 20px;
+  font-size: .8rem; font-weight: 600; padding: 4px 10px; margin: 0;
+}
+.order-details .drawer-body { background: var(--bg); padding: clamp(12px, 3vw, 20px); }
+.order-details .drawer-stack { display: grid; gap: 14px; font-size: .91rem; overflow-wrap: anywhere; }
+.order-details section, .order-line .drawer-stack {
+  padding: 16px 18px; border-radius: 14px; background: white; border: 1px solid var(--line);
+  box-shadow: 0 2px 4px #10213d05; min-width: 0;
+}
+.order-details h4 { margin: 0 0 12px; display: flex; align-items: center; gap: 9px; font-size: .96rem; }
+.order-details h4 svg { color: var(--brand); }
+.order-details p { margin: 0; color: #405472; }
+.order-details .kv-list, .order-timeline { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.order-details .kv-list li, .order-timeline li {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 16px; color: #566987;
+}
+.order-details .kv-list strong { text-align: right; color: var(--ink); font-weight: 600; min-width: 0; }
+.order-details .kv-list span:first-child { flex-shrink: 0; }
+.order-details .kv-list .order-total { padding-top: 10px; border-top: 1px solid var(--line); font-size: 1rem; font-weight: 700; color: var(--ink); }
+.order-item {
+  display: flex; align-items: center; text-align: left; color: var(--ink); gap: 12px;
+  border-radius: 10px; background: #f7faff; padding: 10px; border: 1px solid #e5ecf8;
+  cursor: pointer; font: inherit; font-variant-numeric: tabular-nums;
+}
+.order-item:hover { border-color: #a1bef4; }
+.order-item > span { flex: 1; min-width: 0; }
+.order-item small { display: block; color: var(--muted); }
+.order-timeline li { flex-wrap: wrap; gap: 4px; padding: 8px 12px; border-left: 3px solid #ccd7e6; border-radius: 5px; }
+.order-timeline .done { border-color: #25aa80; }
+.order-timeline .current { background: #edf4ff; color: var(--brand-strong); border-color: var(--brand); }
+.order-timeline .current strong::after { content: ' · Current'; font-weight: 500; font-size: .8rem; }
+
+.login-screen { min-height: 100dvh; display: grid; place-items: center; padding: 18px; }
+.login-card.panel { width: min(440px, 100%); padding: clamp(20px, 5vw, 36px); display: grid; gap: 20px; min-width: 0; }
+.login-brand { display: flex; align-items: center; gap: 12px; font-size: 1.12rem; font-weight: 700; }
+.login-card h1, .access-form h3 { margin: 0; letter-spacing: -.035em; }
+.login-card h1 { font-size: 1.55rem; }
+.login-card p, .admin-directory p { margin: 4px 0 0; color: var(--muted); font-size: .9rem; }
+.password-row { display: flex; align-items: center; gap: 6px; }
+.password-row input { min-width: 0; flex: 1; }
+.password-row button { flex-shrink: 0; }
+.login-card small, .access-form small { font-size: .8rem; color: var(--muted); font-weight: 400; }
+.admin-directory article { padding: 18px 0; display: flex; align-items: center; flex-wrap: wrap; gap: 14px; border-top: 1px solid var(--line); }
+.admin-directory article > div { flex: 1 1 230px; overflow-wrap: anywhere; }
+.admin-directory article > svg { color: var(--brand); }
+.admin-editor .drawer-footer > div { width: 100%; }
+.access-form { display: grid; gap: 20px; }
+.access-form > *,.login-card > * { min-width: 0; }
+.access-groups { display: grid; gap: 8px; }
+.access-groups section { border: 1px solid var(--line); border-radius: 12px; }
+.access-groups .is-selected { border-color: #abc7fb; background: #f5f9ff; }
+.access-option { display: flex; align-items: center; gap: 10px; padding: 11px 14px; font-size: .9rem; cursor: pointer; }
+.access-option input { margin: 0; width: 17px; height: 17px; accent-color: var(--brand); }
+.access-option small { margin-left: auto; color: var(--brand-strong); }
+.access-actions { border-top: 1px solid #dbe7fa; padding: 6px 0 6px 24px; }
+.access-actions label { padding-block: 6px; }
+@media (max-width: 480px) {
+  .password-row { flex-wrap: wrap; }
+  .password-row input { flex-basis: 70%; }
+  .order-details section { padding: 13px; }
+  .order-item { gap: 7px; }
+  .order-details .kv-list li { flex-wrap: wrap; gap: 4px; }
+  .order-details .kv-list strong { margin-left: auto; }
+}

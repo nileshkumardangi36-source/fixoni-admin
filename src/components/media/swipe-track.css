@@ -1,0 +1,13 @@
+.swipe-track {display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;cursor:grab;user-select:none}
+.swipe-track.swipe-moving {scroll-snap-type:none;cursor:grabbing}
+.swipe-track>div {flex:none;scroll-snap-align:center;min-width:0}
+.swipe-track img,.swipe-track video {pointer-events:none}
+.swipe-track:focus-visible {outline:2px solid #3770fa;outline-offset:-2px}
+.tl-preview {position:relative;isolation:isolate;overflow:hidden;background:#f1f4f8;min-width:0;width:100%}
+.tl-preview .swipe-track {height:100%}
+.tl-preview .swipe-track>div {width:100%;height:100%;overflow:hidden}
+.tl-progress {pointer-events:none;position:absolute;bottom:9px;right:12px;display:flex;gap:3px;filter:drop-shadow(0 1px 2px #0005)}
+.tl-preview .tl-progress span {border-radius:8px;background:#ffffff69;overflow:hidden;flex:1;min-width:0;height:3px}
+.tl-preview .tl-progress i {display:block;height:100%;background:white;transform-origin:left}
+.tl-preview.tl-service .tl-progress {left:12px;bottom:14px;gap:5px}
+.tl-preview.tl-service button {position:absolute;top:50%;transform:translateY(-50%);background:white;color:#1b2437;border:0;border-radius:50%;padding:0;width:30px;height:30px;display:grid;place-items:center;cursor:pointer;box-shadow:0 1px 5px #0002}

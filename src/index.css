@@ -1,0 +1,125 @@
+/* Banner editor fonts — split to avoid URL length limits */
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;0,9..40,800&family=Exo+2:wght@400;600;700;800&family=Figtree:wght@400;600;700;800&family=Inter:wght@400;600;700;800&family=Josefin+Sans:wght@400;600;700&family=Kanit:wght@400;600;700;800&family=Lato:wght@400;700;900&family=Manrope:wght@400;600;700;800&family=Montserrat:wght@400;600;700;800&family=Mulish:wght@400;600;700;800&family=Nunito:wght@400;600;700;800&family=Open+Sans:wght@400;600;700;800&family=Outfit:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@400;600;700;800&family=Quicksand:wght@400;600;700&family=Raleway:wght@400;600;700;800&family=Rubik:wght@400;600;700;800&family=Work+Sans:wght@400;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Crimson+Text:wght@400;600;700&family=EB+Garamond:wght@400;600;700&family=Libre+Baskerville:wght@400;700&family=Lora:wght@400;600;700&family=Merriweather:wght@400;700&family=Noto+Serif:wght@400;600;700&family=PT+Serif:wght@400;700&family=Playfair+Display:wght@400;600;700;800&family=Roboto+Slab:wght@400;600;700;800&family=Source+Serif+4:wght@400;600;700&family=Spectral:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Alfa+Slab+One&family=Anton&family=Archivo+Black&family=Bangers&family=Bebas+Neue&family=Comfortaa:wght@400;600;700&family=Fredoka:wght@400;600;700&family=Lobster&family=Oswald:wght@400;600;700&family=Pacifico&family=Righteous&family=Space+Grotesk:wght@400;600;700&family=Titan+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Allura&family=Amatic+SC:wght@400;700&family=Caveat:wght@400;600;700&family=Dancing+Script:wght@400;600;700&family=Great+Vibes&family=Handlee&family=Indie+Flower&family=Kalam:wght@400;700&family=Patrick+Hand&family=Sacramento&family=Satisfy&family=Shadows+Into+Light&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Fira+Code:wght@400;600;700&family=IBM+Plex+Mono:wght@400;600;700&family=Inconsolata:wght@400;600;700&family=JetBrains+Mono:wght@400;600;700&family=Roboto+Mono:wght@400;600;700&family=Source+Code+Pro:wght@400;600;700&family=Space+Mono:wght@400;700&family=Ubuntu+Mono:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&display=swap');
+
+:root {
+  --bg: #f4f7fc;
+  --surface: #ffffff;
+  --ink: #10213d;
+  --text: var(--ink);
+  --muted: #64748b;
+  --line: #dbe5f2;
+  --brand: #1f64f2;
+  --brand-strong: #1348b8;
+  --brand-soft: #e7efff;
+  --primary: var(--brand);
+  --primary-rgb: 31, 100, 242;
+  --accent: #0ea5e9;
+  --accent-soft: #e0f2fe;
+  --success: #15803d;
+  --success-soft: #dcfce7;
+  --warning: #a16207;
+  --warning-soft: #fef3c7;
+  --danger: #b91c1c;
+  --danger-soft: #fee2e2;
+  --sidebar: #071b3a;
+  --sidebar-ink: #eaf2ff;
+  --card-bg: var(--surface);
+  --shadow: 0 12px 34px rgba(30, 64, 175, 0.08);
+  --radius: 16px;
+  font-family: 'DM Sans', system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--ink);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+html {
+  scrollbar-width: thin;
+  scrollbar-color: #3b82f6 #eaf0f8;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #3b82f6 #eaf0f8;
+}
+
+*::-webkit-scrollbar {
+  width: 11px;
+  height: 11px;
+}
+
+*::-webkit-scrollbar-track {
+  border-radius: 999px;
+  background: #eaf0f8;
+}
+
+*::-webkit-scrollbar-thumb {
+  min-height: 42px;
+  border: 2px solid #eaf0f8;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #60a5fa 0%, #1f64f2 100%);
+  box-shadow: inset 0 0 0 1px rgba(19, 72, 184, 0.16);
+  transition: background 160ms ease, box-shadow 160ms ease;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #3b82f6 0%, #1348b8 100%);
+  box-shadow: inset 0 0 0 1px rgba(7, 27, 58, 0.16), 0 0 0 2px rgba(31, 100, 242, 0.1);
+}
+
+*::-webkit-scrollbar-thumb:active {
+  background: #1348b8;
+}
+
+*::-webkit-scrollbar-corner {
+  background: #eaf0f8;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+#root {
+  min-height: 100vh;
+}
